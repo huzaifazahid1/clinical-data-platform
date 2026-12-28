@@ -26,3 +26,4 @@ What AI was used for, what it got wrong, and what I changed or rejected.
 | 28 Dec | A pale, flat page | I rejected it as basic, with weak 3D | Dark stage, deeper globe, drag to turn |
 | 28 Dec | A dark navy page with glowing dots and very large headings | I rejected it: it looked like any AI product and the text was far too big | Off-white journal look, one green accent, serif headings at 48px or less |
 | 28 Dec | A first proposal and video script | I rejected both: the proposal did not follow a proposal format, and some lines in the script claimed too much | Proposal rebuilt around objectives and results. Script reduced to what the screen shows |
+| 28 Dec | A proposal PDF with green headings and the page's serif font | I rejected it: a formal document should be black, in a standard font | Black text, Times New Roman, one page |

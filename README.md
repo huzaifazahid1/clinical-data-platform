@@ -145,7 +145,7 @@ Try it: after the main question, ask for "5.7 or more". It is refused, because t
 | [Privacy](docs/04-privacy.md) | IDs, date shifting, the guard and what it cannot stop |
 | [Query API](docs/05-api.md) | Endpoints, filters and the Gemini step |
 | [AI log](docs/08-ai-log.md) | What AI was used for, what it got wrong and what was rejected |
-| [Proposal](submission/one-page.md) | The project on one page |
+| [Proposal](submission/proposal.pdf) | The project on one page |
 
 ## Credits
 
