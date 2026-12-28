@@ -1,0 +1,24 @@
+DATE,PATIENT,ENCOUNTER,CODE,DESCRIPTION,VALUE,UNITS,TYPE
+2018-05-01T10:00:00Z,orig-B01,enc-B01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,48,%,numeric
+2018-05-01T10:00:00Z,orig-B01,enc-B01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,48,mmol/mol,numeric
+2020-02-30T10:00:00Z,orig-B01,enc-B01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.1,%,numeric
+2018-05-01T10:00:00Z,orig-NOBODY,enc-NOBODY,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.1,%,numeric
+2018-06-01T10:00:00Z,orig-B01,enc-B01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.2,%,numeric
+2018-06-01T10:00:00Z,orig-B01,enc-B01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.2,%,numeric
+1950-01-01T10:00:00Z,orig-B01,enc-B01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.1,%,numeric
+2999-01-01T10:00:00Z,orig-B01,enc-B01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.1,%,numeric
+2018-05-01T10:00:00Z,orig-B03,enc-B03,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.1,%,numeric
+2018-05-01T10:00:00Z,orig-B01,enc-B01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,high,%,numeric
+2018-05-01T10:00:00Z,orig-B01,enc-B01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,nan,%,numeric
+2018-05-01T10:00:00Z,orig-B01,enc-B01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,,%,numeric
+2018-05-01T10:00:00Z,orig-B01,enc-B01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.1,,numeric
+2018-05-01T10:00:00Z,orig-B01,enc-B01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.1,furlongs,numeric
+,orig-B01,enc-B01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.1,%,numeric
+2018-05-01T10:00:00Z,orig-B01,enc-B01,X-1,Unknown lab,3,{score},picture
+2018-05-01T10:00:00Z,orig-B01,enc-B01,10834-0,Globulin [Mass/volume] in Serum by calculation,2.7,g/L,numeric
+2018-05-01T10:00:00Z,orig-B01,enc-B01,10834-0,Globulin [Mass/volume] in Serum by calculation,28,g/L,numeric
+2018-05-01T10:00:00Z,orig-B01,enc-B01,2885-2,Protein [Mass/volume] in Serum or Plasma,70,g/dL,numeric
+2018-05-01T10:00:00Z,orig-B01,enc-B01,72166-2,Tobacco smoking status NHIS,Never smoker,,text
+2018-07-01T10:00:00Z,orig-B01,enc-B01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.3,%,text
+2018-05-01T10:00:00Z,orig-B01,enc-B01
+2018-08-01T10:00:00Z,orig-B01,enc-B01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,61,furlongs,numeric

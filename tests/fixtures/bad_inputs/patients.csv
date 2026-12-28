@@ -1,0 +1,10 @@
+Id,BIRTHDATE,DEATHDATE,SSN,DRIVERS,PASSPORT,PREFIX,FIRST,LAST,SUFFIX,MAIDEN,MARITAL,RACE,ETHNICITY,GENDER,BIRTHPLACE,ADDRESS,CITY,STATE,COUNTY,ZIP,LAT,LON,HEALTHCARE_EXPENSES,HEALTHCARE_COVERAGE
+orig-B01,1960-01-01,,999-B01,DRVB01,PASSB01,Mx.,ZyxfirstB01,QuorlastB01,,VexmaidenB01,S,invented,invented,F,BirthtownB01,B01 Nowhere Lane,FaketownB01,Fakestate,Fakecounty,ZIPB01,0.0,0.0,0,0
+orig-B02,1961-01-01,2019-01-01,999-B02,DRVB02,PASSB02,Mx.,ZyxfirstB02,QuorlastB02,,VexmaidenB02,S,invented,invented,M,BirthtownB02,B02 Nowhere Lane,FaketownB02,Fakestate,Fakecounty,ZIPB02,0.0,0.0,0,0
+orig-B02,1961-01-01,2019-01-01,999-B02,DRVB02,PASSB02,Mx.,ZyxfirstB02,QuorlastB02,,VexmaidenB02,S,invented,invented,M,BirthtownB02,B02 Nowhere Lane,FaketownB02,Fakestate,Fakecounty,ZIPB02,0.0,0.0,0,0
+orig-B03,1970-01-01,,999-B03,DRVB03,PASSB03,Mx.,ZyxfirstB03,QuorlastB03,,VexmaidenB03,S,invented,invented,F,BirthtownB03,B03 Nowhere Lane,FaketownB03,Fakestate,Fakecounty,ZIPB03,0.0,0.0,0,0
+orig-B03,1971-01-01,,999-B03,DRVB03,PASSB03,Mx.,ZyxfirstB03,QuorlastB03,,VexmaidenB03,S,invented,invented,F,BirthtownB03,B03 Nowhere Lane,FaketownB03,Fakestate,Fakecounty,ZIPB03,0.0,0.0,0,0
+orig-B04,,,999-B04,DRVB04,PASSB04,Mx.,ZyxfirstB04,QuorlastB04,,VexmaidenB04,S,invented,invented,F,BirthtownB04,B04 Nowhere Lane,FaketownB04,Fakestate,Fakecounty,ZIPB04,0.0,0.0,0,0
+orig-B05,1990-01-01,1980-01-01,999-B05,DRVB05,PASSB05,Mx.,ZyxfirstB05,QuorlastB05,,VexmaidenB05,S,invented,invented,F,BirthtownB05,B05 Nowhere Lane,FaketownB05,Fakestate,Fakecounty,ZIPB05,0.0,0.0,0,0
+orig-B06,2001-02-29,,999-B06,DRVB06,PASSB06,Mx.,ZyxfirstB06,QuorlastB06,,VexmaidenB06,S,invented,invented,F,BirthtownB06,B06 Nowhere Lane,FaketownB06,Fakestate,Fakecounty,ZIPB06,0.0,0.0,0,0
+orig-B07,1970-01-01,,999-B07,DRVB07,PASSB07,Mx.,ZyxfirstB07,QuorlastB07,,VexmaidenB07,S,invented,invented,x,BirthtownB07,B07 Nowhere Lane,FaketownB07,Fakestate,Fakecounty,ZIPB07,0.0,0.0,0,0

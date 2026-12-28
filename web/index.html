@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clinical data platform</title>
+  <meta name="description" content="Ask questions about a group of patients. Get counts, never records.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%2314553F'/%3E%3C/svg%3E">
+  <link rel="preload" href="./fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./css/style.css">
+  <script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
+  <script src="./vendor/gsap.min.js" defer></script>
+  <script src="./vendor/ScrollTrigger.min.js" defer></script>
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <header class="top">
+    <span class="product">Clinical data platform</span>
+    <a class="button small" href="#tool">Go to the tool</a>
+  </header>
+
+  <main>
+    <section class="hero" data-formation="cloud" aria-labelledby="hero-title">
+      <div class="words">
+        <h1 id="hero-title">Two harmless questions can <em>expose one patient</em></h1>
+        <p class="lead">This tool counts patients for researchers and keeps every person hidden in the crowd. Every dot is one patient. Drag the dots, or scroll to see how a count can give someone away.</p>
+        <p class="buttons"><a class="button" href="#tool">Ask a question</a><a class="button quiet" href="#story">Watch the leak</a></p>
+      </div>
+      <div class="stage"></div>
+      <dl class="stats">
+        <div><dt>Patients in the crowd</dt><dd id="stat-patients">–</dd></div>
+        <div><dt>Rows cleaned</dt><dd id="stat-rows">–</dd></div>
+        <div><dt>Records you can see</dt><dd>none</dd></div>
+      </dl>
+    </section>
+
+    <section id="story" class="scene-step" data-formation="fifty" aria-labelledby="step-1">
+      <div class="words">
+        <p class="note">Invented example</p>
+        <h2 id="step-1">“How many patients have diabetes?”</h2>
+        <p class="figure">50</p>
+        <p>A fair question, and a fair answer. Nobody can be picked out of fifty people.</p>
+      </div>
+      <div class="stage"></div>
+    </section>
+
+    <section class="scene-step" data-formation="exposed" aria-labelledby="step-2">
+      <div class="words">
+        <p class="note">Invented example</p>
+        <h2 id="step-2">“How many of them are under 95?”</h2>
+        <p class="figure">49</p>
+        <p>Now we know that exactly one patient with diabetes is 95 or older. In a small town, that is a name.</p>
+        <p class="strong">Nobody asked for a name. Two questions were enough.</p>
+      </div>
+      <div class="stage"></div>
+    </section>
+
+    <section class="scene-step" data-formation="closed" aria-labelledby="step-3">
+      <div class="words">
+        <p class="note">The same two questions, with our rules</p>
+        <h2 id="step-3">So we built a system that knows when not to answer</h2>
+        <p class="figure refused">Not shown</p>
+        <p>Each new question is compared with every question already answered. If one group sits inside the other and they differ by fewer than 10 people, the second answer stays closed.</p>
+      </div>
+      <div class="stage"></div>
+    </section>
+
+    <section id="tool" class="tool" data-formation="tool" aria-labelledby="tool-title" tabindex="-1">
+      <div class="heading">
+        <h2 id="tool-title">Ask about the group</h2>
+        <p>Set the filters, then count. You get a number, never a record.</p>
+      </div>
+
+      <div class="columns">
+        <div class="controls panel">
+          <form id="ask" class="ask" hidden>
+            <label for="question">Type a question</label>
+            <textarea id="question" rows="3" maxlength="500" required minlength="3"
+              placeholder="Adults with diabetes whose HbA1c was above 5.7 after they started metformin"></textarea>
+            <p class="hint">Don't type names or personal details. Questions are sent to Google Gemini.</p>
+            <button class="button quiet" type="submit">Fill in the filters</button>
+            <div id="ask-status" role="status"></div>
+          </form>
+          <p id="ask-off" class="hint" hidden>Typed questions are off, because no Gemini key is set. The filters do the same job.</p>
+
+          <form id="filters" novalidate autocomplete="off">
+            <fieldset>
+              <legend>Who</legend>
+              <div class="field">
+                <label for="condition">Diagnosis</label>
+                <select id="condition"><option value="">Any diagnosis</option></select>
+              </div>
+              <div class="field choices" role="radiogroup" aria-label="Gender">
+                <label><input type="radio" name="gender" value="" checked><span>Everyone</span></label>
+                <label><input type="radio" name="gender" value="F"><span>Women</span></label>
+                <label><input type="radio" name="gender" value="M"><span>Men</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Drug</legend>
+              <div class="field">
+                <label for="drug">Took</label>
+                <select id="drug"><option value="">Any drug or none</option></select>
+              </div>
+              <div class="field pair">
+                <div>
+                  <label for="min-age">Youngest at first dose</label>
+                  <input id="min-age" type="number" min="0" max="120" step="1" inputmode="numeric" disabled>
+                </div>
+                <div>
+                  <label for="max-age">Oldest at first dose</label>
+                  <input id="max-age" type="number" min="0" max="120" step="1" inputmode="numeric" disabled>
+                </div>
+              </div>
+              <p class="hint" data-needs-drug>Choose a drug to use the ages.</p>
+            </fieldset>
+
+            <fieldset>
+              <legend>Lab result</legend>
+              <div class="field">
+                <label for="lab">Test</label>
+                <select id="lab"><option value="">Any test or none</option></select>
+              </div>
+              <div class="field pair">
+                <div>
+                  <label for="op">Result is</label>
+                  <select id="op" disabled>
+                    <option value="">any value</option>
+                    <option value="&gt;">above</option>
+                    <option value="&gt;=">at or above</option>
+                    <option value="&lt;">below</option>
+                    <option value="&lt;=">at or below</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="value">Value <span id="unit" class="unit"></span></label>
+                  <input id="value" type="number" step="any" inputmode="decimal" disabled>
+                </div>
+              </div>
+              <div class="field">
+                <label for="timing">When</label>
+                <select id="timing" disabled>
+                  <option value="any_time">at any time</option>
+                  <option value="after_first_drug">on a later day than the first dose</option>
+                </select>
+              </div>
+              <p class="hint">A patient matches if at least one result fits.</p>
+            </fieldset>
+
+            <div class="actions">
+              <button id="count" class="button" type="submit">Count patients</button>
+              <button id="example" class="text-button" type="button">Use the challenge question</button>
+              <button id="clear" class="text-button" type="button">Clear</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="result">
+          <div class="stage"></div>
+          <div class="panel">
+            <div id="chips" class="question-bar" role="group" aria-label="Your question. Press a filter to remove it."></div>
+            <div id="result" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cleaned" aria-labelledby="cleaned-title">
+      <div class="heading">
+        <h2 id="cleaned-title">Every removed row has a reason</h2>
+        <p id="cleaned-lead">Loading the cleaning report.</p>
+      </div>
+      <div id="report"></div>
+    </section>
+
+    <section class="limits" aria-labelledby="limits-title">
+      <div class="heading">
+        <h2 id="limits-title">What this can't stop</h2>
+        <p>No system that gives exact counts is perfectly private. These gaps are real.</p>
+      </div>
+      <dl>
+        <div><dt>Three or more questions combined</dt><dd>We compare questions in pairs. A set of questions where no two are close can still be solved like a puzzle.</dd></div>
+        <div><dt>The refusal itself</dt><dd>“Not shown” tells you the number was small or close to an earlier one. That is a small clue.</dd></div>
+        <div><dt>A trait everyone shares</dt><dd>If every patient in a group is an adult, the count says so about each of them.</dd></div>
+        <div><dt>Someone who holds the database file</dt><dd>IDs are replaced and dates are shifted, but gender, ages and the gaps between dates are inside, so the file must stay private.</dd></div>
+      </dl>
+      <p class="wide">Larger systems add a question limit per person, random noise and human review. We left noise out because this challenge needs exact answers.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Data: Coherent Data Set, MITRE, CC BY 4.0. All patients are synthetic.</p>
+  </footer>
+</body>
+</html>

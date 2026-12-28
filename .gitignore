@@ -1,0 +1,36 @@
+# Private or large: never share
+.env
+data/raw/*
+!data/raw/README.md
+build/
+personal/
+docs/source/
+START-HERE.md
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# System and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Working notes, not part of the submission
+CLAUDE.md
+.claude/
+docs/01*
+docs/06*
+docs/07*
+docs/09*
+docs/PROGRESS.md
+submission/video-script.md
+data/sample/
+web/css/README.md
+web/js/README.md
+video/

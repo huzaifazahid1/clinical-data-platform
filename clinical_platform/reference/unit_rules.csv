@@ -1,0 +1,27 @@
+code,from_unit,value_from,value_below,factor,add,decimals,note
+1742-6,[iU]/L,,,1,0,,Same unit written two ways
+1920-8,[iU]/L,,,1,0,,Same unit written two ways
+6768-6,[iU]/L,,,1,0,,Same unit written two ways
+10834-0,g/L,0,10,1,0,,"Assumption: the label is wrong, because adult globulin is about 2 to 3.5 g/dL"
+10834-0,g/L,10,,0.1,0,2,A genuine g/L result
+2885-2,g/dL,30,150,0.1,0,2,"Assumption: the label is wrong, because adult total protein is about 60 to 80 g/L"
+2885-2,g/L,,,0.1,0,2,
+33914-3,mL/min,,,1,0,,"Assumption: eGFR is normally reported per 1.73 m2"
+4548-4,mmol/mol,,,0.0915,2.15,1,IFCC to NGSP
+2339-0,mmol/L,,,18.016,0,1,
+2345-7,mmol/L,,,18.016,0,1,
+2093-3,mmol/L,,,38.67,0,1,
+2085-9,mmol/L,,,38.67,0,1,
+18262-6,mmol/L,,,38.67,0,1,
+2571-8,mmol/L,,,88.57,0,1,
+38483-4,umol/L,,,0.01131,0,2,
+2160-0,umol/L,,,0.01131,0,2,
+718-7,g/L,,,0.1,0,2,
+1751-7,g/L,,,0.1,0,2,
+29463-7,[lb_av],,,0.45359237,0,1,
+8302-2,[in_i],,,2.54,0,1,
+8302-2,m,,,100,0,1,
+8310-5,[degF],,,0.5555555556,-17.7777777778,1,
+6298-4,meq/L,,,1,0,,Equal for this ion
+2947-0,meq/L,,,1,0,,Equal for this ion
+2069-3,meq/L,,,1,0,,Equal for this ion

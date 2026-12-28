@@ -1,0 +1,27 @@
+Id,BIRTHDATE,DEATHDATE,SSN,DRIVERS,PASSPORT,PREFIX,FIRST,LAST,SUFFIX,MAIDEN,MARITAL,RACE,ETHNICITY,GENDER,BIRTHPLACE,ADDRESS,CITY,STATE,COUNTY,ZIP,LAT,LON,HEALTHCARE_EXPENSES,HEALTHCARE_COVERAGE
+orig-M01,1951-06-15,,999-M01,DRVM01,PASSM01,Mx.,ZyxfirstM01,QuorlastM01,,VexmaidenM01,S,invented,invented,F,BirthtownM01,M01 Nowhere Lane,FaketownM01,Fakestate,Fakecounty,ZIPM01,0.0,0.0,0,0
+orig-M02,1952-06-15,,999-M02,DRVM02,PASSM02,Mx.,ZyxfirstM02,QuorlastM02,,VexmaidenM02,S,invented,invented,M,BirthtownM02,M02 Nowhere Lane,FaketownM02,Fakestate,Fakecounty,ZIPM02,0.0,0.0,0,0
+orig-M03,1953-06-15,,999-M03,DRVM03,PASSM03,Mx.,ZyxfirstM03,QuorlastM03,,VexmaidenM03,S,invented,invented,F,BirthtownM03,M03 Nowhere Lane,FaketownM03,Fakestate,Fakecounty,ZIPM03,0.0,0.0,0,0
+orig-M04,1954-06-15,,999-M04,DRVM04,PASSM04,Mx.,ZyxfirstM04,QuorlastM04,,VexmaidenM04,S,invented,invented,M,BirthtownM04,M04 Nowhere Lane,FaketownM04,Fakestate,Fakecounty,ZIPM04,0.0,0.0,0,0
+orig-M05,1955-06-15,,999-M05,DRVM05,PASSM05,Mx.,ZyxfirstM05,QuorlastM05,,VexmaidenM05,S,invented,invented,F,BirthtownM05,M05 Nowhere Lane,FaketownM05,Fakestate,Fakecounty,ZIPM05,0.0,0.0,0,0
+orig-M06,1956-06-15,,999-M06,DRVM06,PASSM06,Mx.,ZyxfirstM06,QuorlastM06,,VexmaidenM06,S,invented,invented,M,BirthtownM06,M06 Nowhere Lane,FaketownM06,Fakestate,Fakecounty,ZIPM06,0.0,0.0,0,0
+orig-M07,1957-06-15,,999-M07,DRVM07,PASSM07,Mx.,ZyxfirstM07,QuorlastM07,,VexmaidenM07,S,invented,invented,F,BirthtownM07,M07 Nowhere Lane,FaketownM07,Fakestate,Fakecounty,ZIPM07,0.0,0.0,0,0
+orig-M08,1958-06-15,,999-M08,DRVM08,PASSM08,Mx.,ZyxfirstM08,QuorlastM08,,VexmaidenM08,S,invented,invented,M,BirthtownM08,M08 Nowhere Lane,FaketownM08,Fakestate,Fakecounty,ZIPM08,0.0,0.0,0,0
+orig-M09,1997-03-10,,999-M09,DRVM09,PASSM09,Mx.,ZyxfirstM09,QuorlastM09,,VexmaidenM09,S,invented,invented,F,BirthtownM09,M09 Nowhere Lane,FaketownM09,Fakestate,Fakecounty,ZIPM09,0.0,0.0,0,0
+orig-M10,1960-01-01,,999-M10,DRVM10,PASSM10,Mx.,ZyxfirstM10,QuorlastM10,,VexmaidenM10,S,invented,invented,M,BirthtownM10,M10 Nowhere Lane,FaketownM10,Fakestate,Fakecounty,ZIPM10,0.0,0.0,0,0
+orig-M11,1961-01-01,,999-M11,DRVM11,PASSM11,Mx.,ZyxfirstM11,QuorlastM11,,VexmaidenM11,S,invented,invented,F,BirthtownM11,M11 Nowhere Lane,FaketownM11,Fakestate,Fakecounty,ZIPM11,0.0,0.0,0,0
+orig-M12,1962-01-01,,999-M12,DRVM12,PASSM12,Mx.,ZyxfirstM12,QuorlastM12,,VexmaidenM12,S,invented,invented,M,BirthtownM12,M12 Nowhere Lane,FaketownM12,Fakestate,Fakecounty,ZIPM12,0.0,0.0,0,0
+orig-N01,1960-01-01,,999-N01,DRVN01,PASSN01,Mx.,ZyxfirstN01,QuorlastN01,,VexmaidenN01,S,invented,invented,F,BirthtownN01,N01 Nowhere Lane,FaketownN01,Fakestate,Fakecounty,ZIPN01,0.0,0.0,0,0
+orig-N02,1960-01-01,,999-N02,DRVN02,PASSN02,Mx.,ZyxfirstN02,QuorlastN02,,VexmaidenN02,S,invented,invented,M,BirthtownN02,N02 Nowhere Lane,FaketownN02,Fakestate,Fakecounty,ZIPN02,0.0,0.0,0,0
+orig-N03,1997-03-11,,999-N03,DRVN03,PASSN03,Mx.,ZyxfirstN03,QuorlastN03,,VexmaidenN03,S,invented,invented,F,BirthtownN03,N03 Nowhere Lane,FaketownN03,Fakestate,Fakecounty,ZIPN03,0.0,0.0,0,0
+orig-N04,1960-01-01,,999-N04,DRVN04,PASSN04,Mx.,ZyxfirstN04,QuorlastN04,,VexmaidenN04,S,invented,invented,M,BirthtownN04,N04 Nowhere Lane,FaketownN04,Fakestate,Fakecounty,ZIPN04,0.0,0.0,0,0
+orig-N05,1960-01-01,,999-N05,DRVN05,PASSN05,Mx.,ZyxfirstN05,QuorlastN05,,VexmaidenN05,S,invented,invented,F,BirthtownN05,N05 Nowhere Lane,FaketownN05,Fakestate,Fakecounty,ZIPN05,0.0,0.0,0,0
+orig-N06,1960-01-01,,999-N06,DRVN06,PASSN06,Mx.,ZyxfirstN06,QuorlastN06,,VexmaidenN06,S,invented,invented,M,BirthtownN06,N06 Nowhere Lane,FaketownN06,Fakestate,Fakecounty,ZIPN06,0.0,0.0,0,0
+orig-N07,1960-01-01,,999-N07,DRVN07,PASSN07,Mx.,ZyxfirstN07,QuorlastN07,,VexmaidenN07,S,invented,invented,F,BirthtownN07,N07 Nowhere Lane,FaketownN07,Fakestate,Fakecounty,ZIPN07,0.0,0.0,0,0
+orig-N08,1960-01-01,,999-N08,DRVN08,PASSN08,Mx.,ZyxfirstN08,QuorlastN08,,VexmaidenN08,S,invented,invented,M,BirthtownN08,N08 Nowhere Lane,FaketownN08,Fakestate,Fakecounty,ZIPN08,0.0,0.0,0,0
+orig-N09,1960-01-01,,999-N09,DRVN09,PASSN09,Mx.,ZyxfirstN09,QuorlastN09,,VexmaidenN09,S,invented,invented,F,BirthtownN09,N09 Nowhere Lane,FaketownN09,Fakestate,Fakecounty,ZIPN09,0.0,0.0,0,0
+orig-N10,1960-01-01,,999-N10,DRVN10,PASSN10,Mx.,ZyxfirstN10,QuorlastN10,,VexmaidenN10,S,invented,invented,M,BirthtownN10,N10 Nowhere Lane,FaketownN10,Fakestate,Fakecounty,ZIPN10,0.0,0.0,0,0
+orig-O01,1980-01-01,,999-O01,DRVO01,PASSO01,Mx.,ZyxfirstO01,QuorlastO01,,VexmaidenO01,S,invented,invented,F,BirthtownO01,O01 Nowhere Lane,FaketownO01,Fakestate,Fakecounty,ZIPO01,0.0,0.0,0,0
+orig-O02,1980-01-01,,999-O02,DRVO02,PASSO02,Mx.,ZyxfirstO02,QuorlastO02,,VexmaidenO02,S,invented,invented,F,BirthtownO02,O02 Nowhere Lane,FaketownO02,Fakestate,Fakecounty,ZIPO02,0.0,0.0,0,0
+orig-O03,1980-01-01,,999-O03,DRVO03,PASSO03,Mx.,ZyxfirstO03,QuorlastO03,,VexmaidenO03,S,invented,invented,F,BirthtownO03,O03 Nowhere Lane,FaketownO03,Fakestate,Fakecounty,ZIPO03,0.0,0.0,0,0
+orig-O04,1980-01-01,,999-O04,DRVO04,PASSO04,Mx.,ZyxfirstO04,QuorlastO04,,VexmaidenO04,S,invented,invented,F,BirthtownO04,O04 Nowhere Lane,FaketownO04,Fakestate,Fakecounty,ZIPO04,0.0,0.0,0,0

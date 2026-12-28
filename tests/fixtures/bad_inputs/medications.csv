@@ -1,0 +1,5 @@
+START,STOP,PATIENT,PAYER,ENCOUNTER,CODE,DESCRIPTION,BASE_COST,PAYER_COVERAGE,DISPENSES,TOTALCOST,REASONCODE,REASONDESCRIPTION
+2018-05-01T10:00:00Z,,orig-B01,payer-B01,enc-B01,860975,24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet,1,0,1,1,,
+2018-05-01T10:00:00Z,,orig-B01,payer-B01,enc-B01,1,,1,0,1,1,,
+2020-01-01T00:00:00Z,,orig-B02,payer-B02,enc-B02,860975,24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet,1,0,1,1,,
+2018-05-01T10:00:00Z,,orig-B01,payer-B01,enc-B01,2,Mystery tonic,1,0,1,1,,

@@ -1,0 +1,25 @@
+rule,action,reason
+unreadable_row,removed,"The line has too many or too few columns, or is not UTF-8 text"
+repeated_row,removed,Every column is identical to an earlier row. One copy is kept
+blank_required,removed,"A required value is blank (patient, date, code, result or drug name)"
+conflicting_patient,removed,Different rows share one patient Id. We cannot tell which is right
+bad_date,removed,A date is not a real calendar date
+unknown_patient,removed,"The patient is not in patients.csv, or that patient's own row was removed"
+before_birth,removed,The date is before the patient was born
+future_date,removed,The date is after the day the pipeline ran
+unknown_result_type,removed,TYPE is neither numeric nor text
+not_a_number,removed,The result should be a number and is not
+blank_unit,removed,A numeric result has no unit. We do not guess
+unit_not_convertible,removed,The unit differs from the lab's standard unit and no conversion rule exists
+impossible_value,removed,The value is impossible for this lab
+date_shifted,changed,"All of one patient's dates were moved by the same number of days, to protect privacy"
+timestamp_to_date,changed,Kept the calendar date as written and dropped the time
+stop_before_start,changed,The stop date is before the start date. The stop date is now blank
+unit_relabelled,changed,"The unit was renamed to the lab's standard unit, value unchanged"
+unit_converted,changed,The value was converted to the lab's standard unit
+drug_to_generic,changed,The drug name was reduced to its generic ingredients
+gender_not_recognised,changed,Gender is not F or M. It is now blank
+blank_optional,flagged,"An optional value is blank (stop date, unit of a text answer). Kept as blank"
+after_death,flagged,The record is dated after the patient's death. Kept
+drug_name_not_parsed,flagged,The drug name has no strength to split on. Check its generic name
+lab_not_in_reference,flagged,The lab is not in our reference table. Its most common unit is the standard
