@@ -9,6 +9,7 @@ What AI was used for, what it got wrong, and what I changed or rejected.
 | 27 Dec | Claude | Reading the brief and checking the official data |
 | 27 Dec | Claude | Project structure, written rules and design direction |
 | 28 Dec | Claude Code | Writing the pipeline, guard, API, page and tests from those rules |
+| 28 Dec | Claude Code | Editing the demo video: cuts, captions, graphics, music and sound effects. The screen recordings and the voice are mine |
 
 ## Got wrong, changed or rejected
 
